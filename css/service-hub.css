@@ -16,7 +16,7 @@
 .service-hub-card--featured .service-hub-link { color:#d9f4a2; }
 .service-hub-card:hover,.service-hub-card:focus-visible { transform:translateY(-5px); box-shadow:0 19px 48px rgba(11,55,29,.12); border-color:rgba(38,116,65,.5); }
 .service-hub-card:focus-visible { outline:3px solid #3f914c; outline-offset:3px; }
-@media (min-width:901px) { .service-hub-card:nth-child(4),.service-hub-card:nth-child(5) { grid-column:span 3; } }
+/* Six service cards form balanced three-column rows on desktop. */
 @media (max-width:900px) { .service-hub-card { grid-column:span 3; } }
 @media (max-width:620px) { .service-hub-grid { grid-template-columns:1fr; } .service-hub-card { grid-column:1; min-height:255px; } }
 @media (prefers-reduced-motion: reduce) { .service-hub-card { transition:none; } .service-hub-card:hover { transform:none; } }
