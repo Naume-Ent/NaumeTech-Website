@@ -852,21 +852,7 @@
         <path d="M12 19V5M5 12l7-7 7 7" />
       </svg>
     </button>
-
-    <script>
-      // Official Formspree AJAX integration. Keep the form action as a no-JS fallback.
-      window.formspree = window.formspree || function () {
-        (window.formspree.q = window.formspree.q || []).push(arguments);
-      };
-      window.formspree('initForm', {
-        formElement: '#contact-form',
-        formId: 'xzeewydp',
-        onSuccess: function () {
-          window.location.assign('/thank-you.html');
-        }
-      });
-    </script>
-    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+    <script src="js/contact-form.js" defer></script>
     <script src="js/main.js" defer></script>
     <script src="js/premium.js" defer></script>
   </body>
